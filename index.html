@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paula Meana — Portfolio</title>
+  <meta name="description" content="Portfolio web de Paula Meana." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="deck" aria-label="Portfolio en slides">
+    <!-- Contenedor del slide -->
+    <div class="stage">
+      <button class="nav prev" id="prevBtn" aria-label="Slide anterior">‹</button>
+
+      <figure class="slide">
+        <img id="slideImg" src="assets/pages/1.png" alt="Portfolio slide 1" />
+      </figure>
+
+      <button class="nav next" id="nextBtn" aria-label="Slide siguiente">›</button>
+    </div>
+
+    <!-- Dots -->
+    <div class="dots" id="dots" aria-label="Navegación por slides"></div>
+
+    <!-- Contador (opcional, por si te gusta) -->
+    <div class="counter" id="counter" aria-live="polite">1 / 27</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
